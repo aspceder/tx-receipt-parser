@@ -1,0 +1,10 @@
+[project]
+name = "tx-receipt-parser"
+version = "0.2.0"
+description = "Parse transaction receipts and report gas used and log counts."
+authors = [{ name = "Michal Novotny" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+receipt = "cli:main"
